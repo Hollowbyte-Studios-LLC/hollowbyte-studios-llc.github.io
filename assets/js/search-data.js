@@ -11,10 +11,17 @@ ninja.data = [{
     },
   },{id: "nav-privacy-policy",
           title: "privacy policy",
-          description: "Privacy Policy for WordFlurry by HollowByte Studio LLC",
+          description: "Privacy Policy for WordFlurry by HollowByte Studios LLC",
           section: "Navigation",
           handler: () => {
             window.location.href = "/privacy-policy/";
+          },
+        },{id: "nav-terms-of-service",
+          title: "terms of service",
+          description: "Terms of Service for WordFlurry by HollowByte Studios LLC",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/terms-of-service/";
           },
         },{id: "nav-projects",
           title: "projects",
