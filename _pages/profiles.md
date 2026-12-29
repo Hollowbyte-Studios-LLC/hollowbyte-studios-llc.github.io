@@ -22,7 +22,7 @@ profiles:
     more_info: >
       <p></p>
   - align: right
-    image: prof_pic.jpg
+    image: prof_pic_dana_reinhart.jpg
     content: about_dana_reinhart.md
     image_circular: true # crops the image to make it circular
     more_info: >
