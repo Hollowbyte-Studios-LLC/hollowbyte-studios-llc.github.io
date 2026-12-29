@@ -11,9 +11,8 @@ contact_note: >
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   HollowByte Studios LLC builds secure, scalable, and sustainable software.
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://chatgpt.com/" target="_blank">ChatGPT</a>.
+  <a href="/privacy-policy/">Privacy Policy</a> ·
+  <a href="/terms-of-service/">Terms of Service</a>
 keywords: jekyll, jekyll-theme, software development, game development # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: prof_pic_color.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
